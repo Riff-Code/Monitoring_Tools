@@ -8,9 +8,6 @@ use Illuminate\Support\Facades\Hash;
 
 class UserController extends Controller
 {
-    /**
-     * Pastikan user adalah admin.
-     */
     private function ensureAdmin(): void
     {
         $user = auth()->user();
